@@ -1,0 +1,143 @@
+# ============================================================
+# Confidential / internal docs (DO NOT COMMIT)
+# ============================================================
+PROGRESS.md
+PROGRES.md
+ORCHESTRATOR_PROMPT.md
+idea_c.md
+
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+*.egg
+build/
+dist/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.cover
+*.py,cover
+.hypothesis/
+.tox/
+.nox/
+nosetests.xml
+coverage.xml
+.cache
+
+# Type checkers / linters
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+.ruff_cache/
+
+# ============================================================
+# IDE / Editors / OS
+# ============================================================
+.vscode/
+.idea/
+.cursor/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ============================================================
+# Environment / secrets
+# ============================================================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# ============================================================
+# Logs
+# ============================================================
+*.log
+build.log
+build*.log
+build-test*.log
+build-final*.log
+test-run*.log
+final-run.log
+push.log
+run.log
+vllm-run.log
+
+# ============================================================
+# Model weights / large binaries
+# ============================================================
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.h5
+*.ckpt
+models/
+models_cache/
+
+# ============================================================
+# Outputs / runs / predictions
+# ============================================================
+out-c/
+test-c/
+output/
+/output/
+pred*.csv
+pred_checkpoint*.csv
+pred_checkpoint_BACKUP_*.csv
+
+# ============================================================
+# Vector DB / knowledge base contents (keep .gitkeep)
+# ============================================================
+data/vector_store/*
+!data/vector_store/.gitkeep
+data/knowledge_base/*
+!data/knowledge_base/.gitkeep
+*.faiss
+*.index
+*.sqlite
+*.sqlite3
+*.db
+
+# ============================================================
+# Screenshots / misc artifacts
+# ============================================================
+Screenshot*.png
+*.tmp
+claude-temp-summary.md

@@ -1,0 +1,10 @@
+llm_base_url: http://localhost:23526/v1
+max_reflect: 2
+num_workers: 4
+memory_window: 0
+retrieve_top_k: 5
+rerank_threshold: 0.7
+reasoning_mode: true
+reason_method: beam_search
+enable_dashboard: false
+dashboard_port: 8000
